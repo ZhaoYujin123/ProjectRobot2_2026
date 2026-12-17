@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.kmodel
+*.mp4
+*.mov
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.zip
+P5H*.TXT
+P5H*.txt
+.DS_Store
